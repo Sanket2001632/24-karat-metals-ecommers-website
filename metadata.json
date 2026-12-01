@@ -1,0 +1,6 @@
+{
+  "name": "24 Karat Metals",
+  "description": "Retail e-commerce storefront and seller administration platform for handcrafted copper (Tamba) and brass (Pital) idols, utensils, and heritage artifacts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

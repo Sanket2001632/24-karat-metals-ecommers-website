@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173d35">
+  <meta name="description" content="Shop handcrafted copper and brass idols, utensils and heritage artifacts at 24 Karat Metals.">
+  <link rel="canonical" href="/">
+  <title>24 Karat Metals — Crafted in Metal. Made to Last.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="announcement"><span>✦</span> Timeless metalware for modern homes <span class="announcement-right">Free delivery on orders over ₹1,999</span><a class="admin-shortcut" href="/admin.html">Store admin</a></div>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="24 Karat Metals home">
+      <span class="brand-mark">24<span>K</span></span>
+      <span class="brand-copy"><strong>24 KARAT</strong><small>METALS · EST. WITH CARE</small></span>
+    </a>
+    <div class="search-wrap">
+      <label class="sr-only" for="searchCategory">Search department</label><select id="searchCategory" aria-label="Search department"><option value="All">All</option><option>God Idols</option><option>Utensils</option><option>Artifacts</option><option>Gifting</option><option>Copper</option><option>Brass</option></select>
+      <input id="searchInput" type="search" placeholder="Search products, materials, categories..." autocomplete="off" aria-label="Search products">
+      <button id="searchSubmit" type="button" aria-label="Search">⌕</button>
+      <div id="searchSuggestions" class="search-suggestions hidden"></div>
+    </div>
+    <div class="header-actions">
+      <button class="location-button" id="locationButton" type="button"><span>⌖</span><span><small>Delivering to</small><strong id="locationText">Your location</strong></span><b>⌄</b></button>
+      <button class="account-button" id="accountButton" type="button"><span class="user-icon">♙</span><span>Account</span></button>
+      <button class="cart-button" id="openCartButton" type="button"><span class="cart-icon">▱</span><span>Cart</span><b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <nav class="category-nav" aria-label="Shop categories">
+    <button class="nav-category active" data-category="All">All products</button>
+    <button class="nav-category" data-category="God Idols">God Idols <span>✦</span></button>
+    <button class="nav-category" data-category="Utensils">Utensils</button>
+    <button class="nav-category" data-category="Artifacts">Artifacts</button>
+    <button class="nav-category" data-category="Copper">Copper</button>
+    <button class="nav-category" data-category="Brass">Brass</button>
+    <button class="nav-category" data-category="Gifting">Gifting</button>
+  </nav>
+
+  <main>
+    <section id="accountPage" class="account-page section-shell hidden"><div class="account-page-heading"><div><span class="section-kicker">YOUR 24 KARAT ACCOUNT</span><h1>My account</h1><p>Manage your profile, orders, and saved delivery addresses.</p></div><a class="text-link" href="/">Continue shopping <span>↗</span></a></div><div id="accountPageContent"></div></section>
+    <section id="ordersPage" class="account-page section-shell hidden"><div class="account-page-heading"><div><div class="category-breadcrumb"><a href="/">Home</a><span>›</span><a href="/account">My account</a><span>›</span><strong>Your orders</strong></div><span class="section-kicker">ORDER HISTORY</span><h1>Your orders</h1><p>View your purchases and check their current fulfilment and payment status.</p></div><a class="text-link" href="/account">‹ Back to my account</a></div><div id="ordersPageContent"></div></section>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> THE ART OF METAL, REIMAGINED</div>
+        <h1>Tradition in every<br><em>beautiful detail.</em></h1>
+        <p>Discover copper and brass treasures, crafted to bring warmth, meaning and enduring beauty into your home.</p>
+        <div class="hero-actions"><button class="primary-button" id="exploreButton">Explore collection <span>↗</span></button><span class="hero-note">Thoughtfully made. Forever cherished.</span></div>
+        <div class="hero-proof"><div class="proof-avatars"><span>✦</span><span>✧</span><span>❋</span></div><div><strong>Made for generations</strong><small>Heritage craft, everyday living</small></div></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative brass and copper vessels">
+        <div class="sun-disc"></div><div class="hero-ring ring-one"></div><div class="hero-ring ring-two"></div>
+        <div class="hero-tag"><span class="tag-icon">✦</span><span><strong>THE HERITAGE EDIT</strong><small>Objects with a story</small></span></div>
+        <div class="vessel vessel-back"></div><div class="vessel vessel-main"></div><div class="vessel vessel-small"></div>
+        <div class="hero-art-caption">COPPER <span>·</span> BRASS <span>·</span> CRAFT</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span class="trust-icon">✧</span><span><strong>Timeless craftsmanship</strong><small>Made to be treasured</small></span></div>
+      <div><span class="trust-icon">◇</span><span><strong>Copper &amp; brass</strong><small>Distinctive metal finishes</small></span></div>
+      <div><span class="trust-icon">↗</span><span><strong>Easy, secure shopping</strong><small>A smoother way to shop</small></span></div>
+      <div><span class="trust-icon">♡</span><span><strong>Gifting made special</strong><small>For every meaningful moment</small></span></div>
+    </section>
+
+    <section class="category-section section-shell" id="categoriesSection">
+      <div class="section-heading"><div><span class="section-kicker">FIND YOUR FAVOURITE</span><h2>Shop by category</h2></div><button class="text-link" id="viewAllCategories">View all <span>↗</span></button></div>
+      <div class="category-cards">
+        <button class="category-card cat-idols" data-category="God Idols"><span class="category-visual idol-visual"><span class="mini-idol">ॐ</span></span><span class="category-card-copy"><strong>God Idols</strong><small>Devotion in every detail</small><b>Explore <span>↗</span></b></span></button>
+        <button class="category-card cat-utensils" data-category="Utensils"><span class="category-visual utensil-visual"><span class="mini-pot"></span></span><span class="category-card-copy"><strong>Utensils</strong><small>Everyday, elevated</small><b>Explore <span>↗</span></b></span></button>
+        <button class="category-card cat-artifacts" data-category="Artifacts"><span class="category-visual artifact-visual"><span class="mini-lamp">✧</span></span><span class="category-card-copy"><strong>Artifacts</strong><small>Accents with a story</small><b>Explore <span>↗</span></b></span></button>
+        <button class="category-card cat-gifting" data-category="Gifting"><span class="category-visual gifting-visual"><span class="gift-box">✦</span></span><span class="category-card-copy"><strong>Gifting</strong><small>Thoughtful by nature</small><b>Explore <span>↗</span></b></span></button>
+      </div>
+    </section>
+
+    <section class="products-section section-shell" id="productsSection">
+      <div id="categoryPageIntro" class="category-page-intro hidden"><div class="category-breadcrumb"><a href="/">Home</a><span>›</span><strong id="categoryBreadcrumbName"></strong></div><span class="section-kicker">SHOP THE COLLECTION</span><h1 id="categoryPageTitle"></h1><p id="categoryPageDescription"></p></div>
+      <div class="marketplace-heading"><div><span class="section-kicker">THE 24 KARAT STORE</span><h2 id="productHeading">Shop all products</h2><p id="resultCount" class="result-count">Handpicked favourites in copper and brass.</p></div><div class="marketplace-controls"><label>Sort by <select id="sortSelect"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="newest">Newest arrivals</option></select></label><label>Material <select id="materialFilter"><option value="All">All materials</option><option value="Copper">Copper</option><option value="Brass">Brass</option></select></label></div></div>
+      <div class="marketplace-layout">
+        <aside class="marketplace-sidebar" aria-label="Product filters">
+          <div class="filter-block"><h3>Shop by category</h3><button data-category="All">All departments</button><button data-category="God Idols">God Idols</button><button data-category="Utensils">Utensils</button><button data-category="Artifacts">Artifacts</button><button data-category="Gifting">Gifting</button></div>
+          <div class="filter-block"><h3>Material</h3><label><input type="radio" name="sideMaterial" value="All" checked> All materials</label><label><input type="radio" name="sideMaterial" value="Brass"> Brass</label><label><input type="radio" name="sideMaterial" value="Copper"> Copper</label></div>
+          <form id="priceFilterForm" class="filter-block"><h3>Price</h3><div class="price-range"><label class="sr-only" for="minPrice">Minimum price</label><input id="minPrice" type="number" min="0" placeholder="₹ Min"><span>to</span><label class="sr-only" for="maxPrice">Maximum price</label><input id="maxPrice" type="number" min="0" placeholder="₹ Max"></div><button class="filter-apply" type="submit">Apply</button></form>
+          <div class="filter-block"><h3>Availability</h3><label><input id="inStockOnly" type="checkbox"> In stock</label></div>
+          <button class="clear-all-filters" id="clearFilters" type="button">Clear all filters</button>
+        </aside>
+        <div class="marketplace-results"><div id="activeFilters" class="active-filters"></div><div id="productGrid" class="product-grid" aria-live="polite"></div><div id="emptyState" class="empty-state hidden"><span>⌕</span><h3>No treasures found</h3><p>Try another search or clear your filters.</p><button class="secondary-button" id="clearEmptyFilters">Clear filters</button></div><nav id="productPagination" class="store-pagination" aria-label="Product pages"></nav></div>
+      </div>
+    </section>
+
+    <section class="story-banner section-shell">
+      <div class="story-text"><span class="section-kicker">THE 24 KARAT PROMISE</span><h2>Objects that become<br><em>part of your story.</em></h2><p>From a daily pooja ritual to the centrepiece of a celebration, discover pieces that feel special today and meaningful for years to come.</p><button class="light-button" id="storyShopButton">Find your piece <span>↗</span></button></div>
+      <div class="story-ornament"><div class="ornament-circle"></div><div class="ornament-symbol">❋</div><span>ROOTED IN TRADITION</span></div>
+    </section>
+
+    <section class="newsletter section-shell"><div><span class="section-kicker">A LITTLE GOLD IN YOUR INBOX</span><h2>Good things are worth sharing.</h2><p>New arrivals and offers will be announced here once the store newsletter is configured.</p></div><div class="newsletter-form"><a class="primary-button" href="#productsSection">Explore the collection <span>→</span></a><small>Browse the current catalogue below.</small></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-top"><a class="brand footer-brand" href="/"><span class="brand-mark">24<span>K</span></span><span class="brand-copy"><strong>24 KARAT</strong><small>METALS · EST. WITH CARE</small></span></a><p>Crafted in metal. Made to last.<br>Bringing timeless treasures into modern homes.</p><div class="footer-links"><a href="#productsSection">Shop all</a><a href="#categoriesSection">Categories</a><a href="#footerHelp" id="contactLink">Contact details to be configured</a><a href="/admin.html">Store admin</a></div></div><div class="footer-bottom" id="footerHelp"><span>© <span id="year"></span> 24 Karat Metals. All rights reserved.</span><span>Made with care <b>✦</b></span></div></footer>
+
+  <div class="overlay hidden" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-modal="true" role="dialog">
+    <div class="drawer-header"><div><div class="cart-page-breadcrumb"><a href="/">Home</a><span>›</span><strong>Your cart</strong></div><span class="section-kicker cart-drawer-kicker">YOUR SELECTION</span><h2>Your cart <span id="drawerCartCount">(0)</span></h2></div><a class="cart-continue-link" href="/">Continue shopping <span>↗</span></a><button class="icon-button" id="closeCartButton" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div id="cartEmpty" class="cart-empty"><div class="empty-bag">▱</div><h3>Your cart is waiting</h3><p>Find something meaningful for your home.</p><button class="primary-button" id="continueShopping">Explore products <span>↗</span></button></div>
+    <div id="cartFooter" class="cart-footer hidden"><div class="delivery-progress"><span>✦</span><span id="deliveryMessage">You're close to free delivery!</span></div><div class="progress-track"><span id="deliveryProgress"></span></div><div class="bill-row"><span>Subtotal</span><strong id="cartSubtotal">₹0</strong></div><div class="bill-row"><span>Delivery</span><strong id="deliveryCharge">Calculated at checkout</strong></div><div class="bill-total"><span>Total</span><strong id="cartTotal">₹0</strong></div><button class="primary-button checkout-button" id="checkoutButton">Proceed to checkout <span>→</span></button><small class="secure-note">♡ A thoughtful choice, safely on its way.</small></div>
+  </aside>
+
+  <div class="modal hidden" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalProductName">
+    <button class="modal-close icon-button" id="closeProductModal" aria-label="Close product details">×</button><div id="productModalContent"></div>
+  </div>
+  <div class="modal small-modal hidden" id="locationModal" role="dialog" aria-modal="true" aria-labelledby="locationModalTitle">
+    <button class="modal-close icon-button" id="closeLocationModal" aria-label="Close">×</button><span class="section-kicker">DELIVERY DETAILS</span><h2 id="locationModalTitle">Where should we deliver?</h2><p>Choose an area or enter a PIN code to personalise this browser's delivery display.</p><form id="locationForm"><input id="locationInput" maxlength="60" placeholder="e.g. Pune, 411001" required><button class="primary-button" type="submit">Save location <span>→</span></button></form><small class="modal-footnote">Delivery availability is confirmed by the store after checkout.</small>
+  </div>
+  <div class="modal small-modal hidden" id="accountModal" role="dialog" aria-modal="true" aria-labelledby="accountModalTitle">
+    <button class="modal-close icon-button" id="closeAccountModal" aria-label="Close">×</button><span class="section-kicker">WELCOME TO 24 KARAT</span><h2 id="accountModalTitle">Your account.</h2><div id="authContent"></div><button class="primary-button full-button" id="accountContinue" type="button">Continue shopping <span>→</span></button>
+  </div>
+  <div class="modal small-modal hidden" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <button class="modal-close icon-button" id="closeCheckoutModal" aria-label="Close">×</button><span class="section-kicker">ALMOST YOURS</span><h2 id="checkoutTitle">Let's get it to you.</h2><p>Place a real cash-on-delivery order. No online payment is collected.</p>
+    <form id="checkoutForm" class="checkout-form"><label>Recipient name<input id="customerName" required minlength="2" placeholder="Full name"></label><label>Mobile number<input id="customerPhone" required inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10-digit Indian mobile number"></label><label>Street address<textarea id="customerAddress" required minlength="5" rows="2" placeholder="House / street, area"></textarea></label><label>City<input id="customerCity" required maxlength="100"></label><label>State<input id="customerState" required maxlength="100"></label><label>PIN code<input id="customerPostal" required inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="6-digit PIN code"></label><label>Payment preference<select id="paymentMethod"><option value="cod">Cash on delivery</option></select></label><div class="checkout-summary"><span>Order total</span><strong id="checkoutTotal">₹0</strong></div><button class="primary-button full-button" type="submit">Place COD order <span>→</span></button></form>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script><script src="/commerce.js"></script><script src="/theme.js"></script>
+</body>
+</html>
